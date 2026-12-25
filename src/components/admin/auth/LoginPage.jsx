@@ -217,7 +217,7 @@ export function LoginPage() {
                     <Input
                       id="login-email"
                       type="email"
-                      placeholder="admin@rivervalleyresort.com"
+                      placeholder="contact.RiverValleyResort@gmail.com"
                       className="pl-9"
                       autoComplete="email"
                       {...register("email")}

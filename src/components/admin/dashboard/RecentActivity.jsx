@@ -5,7 +5,7 @@ const activityLog = [
   {
     id: 1,
     event: "LOGIN_SUCCESS",
-    email: "admin@rivervalleyresort.com",
+    email: "contact.RiverValleyResort@gmail.com",
     ip: "203.0.113.42",
     time: "Today, 10:32 PM",
     status: "success",
