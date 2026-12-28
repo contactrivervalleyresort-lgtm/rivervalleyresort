@@ -134,7 +134,7 @@ export function HeroSection() {
       <section className="relative flex min-h-[calc(100vh-80px)] items-end overflow-hidden bg-image-dark">
         <Image
           src="/hero.jpg"
-          alt="Ganga river at sunset, Rishikesh"
+          alt="Ganga river at sunset, Phata, near Kedarnath"
           fill
           priority
           className="object-cover object-center"
@@ -147,7 +147,7 @@ export function HeroSection() {
 
         <div className="container relative z-10 px-5 py-10 md:px-10 md:pt-40 md:pb-20 lg:px-20">
           <p className="font-ui text-xs uppercase tracking-[0.35em] text-white">
-            Rishikesh · Uttarakhand
+            Phata, near Kedarnath · Uttarakhand
           </p>
 
           <h1 className="mt-4 max-w-3xl font-heading text-[2.5rem] leading-[1.08] tracking-tight text-white md:text-5xl lg:text-[4rem]">

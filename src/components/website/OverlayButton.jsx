@@ -11,13 +11,13 @@ const OverlayButton = () => {
         if (isExcluded) return;
 
         const  options = {
-            call: "+919410326904", // Call phone number
-            whatsapp: "+919410326904", // WhatsApp number
+            call: "+918630563718", // Call phone number
+            whatsapp: "+918630563718", // WhatsApp number
             call_to_action: "River Valley Resort", // Call to action
             button_color: "#78874f", // Color of button
             position: "right", // Position may be 'right' or 'left'
             order: "call,whatsapp", // Order of buttons
-            pre_filled_message: "Dear River Valley Resort Team, Please share your current availability, best rates, seasonal packages, and group offers for an upcoming visit to Rishikesh in the coming days to help us finalize our travel plans.", // WhatsApp pre-filled message
+            pre_filled_message: "Dear River Valley Resort Team, Please share your current availability, best rates, seasonal packages, and group offers for an upcoming visit to Phata, Kedarnath in the coming days to help us finalize our travel plans.", // WhatsApp pre-filled message
         };
         const proto = "https:",
             host = "getbutton.io",

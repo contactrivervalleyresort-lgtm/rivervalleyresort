@@ -79,7 +79,7 @@ export default function Banner() {
                 <em className="italic text-primary"> Experience</em>.
               </h2>
               <p className="mt-5 text-justify font-body text-base leading-[1.9] text-black">
-                Experience the joyful spirit of Rishikesh through yoga,
+                Experience the joyful spirit of Phata, near Kedarnath through yoga,
                 meditation, and soulful adventures. Witness the sacred Ganga
                 Aarti, explore waterfalls on refreshing hikes, connect with
                 nature, meditate beside the Ganga, and immerse yourself in

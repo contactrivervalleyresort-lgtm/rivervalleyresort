@@ -106,7 +106,7 @@ export function CtaSection() {
                 <em className="italic text-primary">stillness</em>.
               </h2>
               <p className="mt-5 max-w-xl font-body text-base leading-[1.9] text-foreground">
-                Trusted stays in and around Rishikesh — transparent booking, a
+                Trusted stays in and around Phata, near Kedarnath — transparent booking, a
                 light deposit, and the quiet assurance that someone has already
                 held the room for you.
               </p>
